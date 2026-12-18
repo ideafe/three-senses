@@ -1,0 +1,21 @@
+{
+  "identifier": "IDE-TDL-TEST-0001",
+  "sender": "composer-test@ideafe.org",
+  "sent": "2026-12-18T12:00:00-00:00",
+  "status": "Test",
+  "event": "Tornado Warning",
+  "sameCode": "TOR",
+  "urgency": "Immediate",
+  "severity": "Extreme",
+  "certainty": "Observed",
+  "expires": "2026-12-18T13:00:00-00:00",
+  "senderName": "Three Senses Alert Composer (TEST)",
+  "headline": "TEST tornado warning, this is a test, no action needed",
+  "description": "TEST message from the Three Senses Alert Composer to the IPAWS test lab. This is a TEST. There is no emergency.",
+  "instruction": "This is a TEST. No action is needed.",
+  "area": {
+    "areaDesc": "Oklahoma County, OK (TEST)",
+    "sameGeocodes": ["040109"],
+    "polygons": ["35.4,-97.6 35.6,-97.6 35.6,-97.3 35.4,-97.3 35.4,-97.6"]
+  }
+}
